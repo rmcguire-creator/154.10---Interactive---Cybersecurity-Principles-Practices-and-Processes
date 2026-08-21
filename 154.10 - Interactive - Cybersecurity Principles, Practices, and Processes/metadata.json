@@ -1,0 +1,8 @@
+{
+  "name": "154.10 - Interactive - Cybersecurity Principles, Practices, and Processes",
+  "description": "Interactive educational learning platform for Module 10: Cybersecurity Principles, Practices, and Processes with topic modules, interactive quizzes, flashcards, and virtual cybersecurity labs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
